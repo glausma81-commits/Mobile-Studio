@@ -275,7 +275,7 @@ export default function App() {
                       <ThemeToggle theme={theme} onToggle={setTheme} />
                     </div>
                   </div>
-                  </div>
+                  
                   <h1 className="mt-5 max-w-xl font-display text-4xl font-semibold tracking-[-0.01em] text-black dark:text-[#D9859B] leading-[1.06] sm:text-5xl lg:text-[4rem] [text-wrap:balance]">
                     Präzise Portraits voller Ausdruck und Schärfe.
                   </h1>
