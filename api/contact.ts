@@ -26,12 +26,13 @@ export async function POST(request: Request): Promise<Response> {
   const referral = typeof body?.referral === 'string' ? body.referral.trim() : '';
   const message = typeof body?.message === 'string' ? body.message.trim() : '';
   const consent = Boolean(body?.consent);
-  // 1. Validierung
-  if (name.length < 2 || !email.includes('@') || message.length < 10) {
+  // 1. Validierung: Mindestens eine Kontaktmöglichkeit (E-Mail oder mind. 6 Ziffern Telefon)
+  const hasContact = email.includes('@') || phone.length >= 6;
+  if (name.length < 2 || !hasContact || message.length < 10) {
     return Response.json(
       {
         error:
-          'Bitte geben Sie Ihren Namen, eine gültige E-Mail-Adresse und eine kurze Nachricht ein (mind. 10 Zeichen).',
+          'Bitte geben Sie Ihren Namen, mindestens eine Kontaktmöglichkeit (E-Mail oder Telefon) und eine Nachricht ein (mind. 10 Zeichen).',
       },
       { status: 400 }
     );
