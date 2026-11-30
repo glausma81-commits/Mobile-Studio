@@ -69,7 +69,7 @@ ${message}
     await transporter.sendMail({
       from: `"Website Kontaktformular" <${process.env.GMAIL_USER}>`,
       to: process.env.GMAIL_USER,
-      replyTo: email, // Wenn Sie in Gmail auf "Antworten" klicken, antworten Sie direkt dem Kunden!
+       replyTo: email || process.env.GMAIL_USER, // Wenn keine E-Mail da ist, nimmt er Ihre eigene als Fallback
       subject: `Neue Anfrage (Ref: ${reference}) von ${name}`,
       text: mailText,
     });
