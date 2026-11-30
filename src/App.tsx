@@ -775,7 +775,7 @@ export default function App() {
                       <input
                         id="contact-email"
                         type="email"
-                        required
+                        
                         value={contactEmail}
                         onChange={(e) => setContactEmail(e.target.value)}
                         placeholder="clara@beispiel.de"
