@@ -189,6 +189,15 @@ export default function App() {
 
   const handleContactSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+     const hasValidEmail = contactEmail.trim().includes('@');
+    const hasValidPhone = contactPhone.trim().length >= 6;
+    if (!hasValidEmail && !hasValidPhone) {
+      setContactFeedback({
+        type: 'error',
+        text: 'Bitte geben Sie entweder eine E-Mail-Adresse oder eine Telefonnummer an, damit wir Sie erreichen können.',
+      });
+      return;
+    }
     setContactFeedback(null);
     setContactSubmitting(true);
 
