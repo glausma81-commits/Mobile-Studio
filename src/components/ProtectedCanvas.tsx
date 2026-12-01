@@ -108,7 +108,7 @@ export function ProtectedCanvas({
       if (showCornerMark) {
         const fontSize = Math.max(11 * dpr, Math.round(targetWidth * 0.014));
         ctx.save();
-        ctx.font = `500 ${fontSize}px "Plus Jakarta Sans", sans-serif`;
+        ctx.font = `600 ${fontSize}px "Plus Jakarta Sans", sans-serif`;
         ctx.textAlign = 'right';
         ctx.textBaseline = 'bottom';
         const markText = '© Mobile Studio';
@@ -116,7 +116,7 @@ export function ProtectedCanvas({
         const padY = Math.max(12 * dpr, (targetHeight - Math.min(targetHeight, drawHeight)) / 2 + 14 * dpr);
 
         ctx.shadowColor = 'rgba(0, 0, 0, 0.55)';
-        ctx.shadowBlur = 50 * dpr;
+        ctx.shadowBlur = 500 * dpr;
         ctx.fillStyle = '#D9859B';
         ctx.fillText(markText, targetWidth - padX, targetHeight - padY);
         ctx.restore();
