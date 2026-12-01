@@ -82,7 +82,7 @@ export const SHOWCASE_PHOTOS: ShowcasePhoto[] = [
   {
     id: 'Bokehportrait Miss D.',
     title: 'Bokehportrait Miss D.',
-    category: 'Studio',
+    category: 'Charakter',
     location: 'Zürich',
     year: '2026',
     aspect: 'portrait',
