@@ -55,16 +55,22 @@ export async function POST(request: Request): Promise<Response> {
         pass: process.env.GMAIL_APP_PASSWORD,
       },
     });
-    const mailText = `Neue Kontaktanfrage über Ihre MOBILE STUDIO Website:
-Referenz: ${reference}
-Name: ${name}
-E-Mail: ${email}
-Telefon: ${phone || 'Keine Angabe'}
-Personenanzahl: ${peopleCount || 'Keine Angabe'}
-Kategorie: ${category || 'Allgemein'}
+        const mailText = `Neue Kontaktanfrage über Ihre Website
+==================================================
+Referenz:   ${reference}
+--- KONTAKTDATEN ---
+Name:       ${name}
+E-Mail:     ${email || 'Keine Angabe'}
+Telefon:    ${phone || 'Keine Angabe'}
+--- PROJEKTDETAILS ---
+Bereich:    ${category || 'Allgemeine Anfrage'}
+Personen:   ${peopleCount || 'Keine Angabe'}
 Empfehlung: ${referral || 'Keine Angabe'}
-Nachricht:
+--- NACHRICHT ---
 ${message}
+==================================================
+Hinweis: Falls eine E-Mail angegeben wurde, können Sie
+einfach auf "Antworten" klicken, um direkt zu schreiben.
 `;
     await transporter.sendMail({
       from: `"Website Kontaktformular" <${process.env.GMAIL_USER}>`,
