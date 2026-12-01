@@ -117,7 +117,7 @@ export function ProtectedCanvas({
 
         ctx.shadowColor = 'rgba(0, 0, 0, 0.55)';
         ctx.shadowBlur = 0 * dpr;
-        ctx.fillStyle = '#9F3A58';
+        ctx.fillStyle = 'rgba(0, 0, 0, 0.75)';
         ctx.fillText(markText, targetWidth - padX, targetHeight - padY);
         ctx.restore();
       }
