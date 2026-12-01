@@ -108,7 +108,7 @@ export function ProtectedCanvas({
       if (showCornerMark) {
         const fontSize = Math.max(11 * dpr, Math.round(targetWidth * 0.022));
         ctx.save();
-        ctx.font = `600 ${fontSize}px "Plus Jakarta Sans", sans-serif`;
+        ctx.font = `550 ${fontSize}px "Plus Jakarta Sans", sans-serif`;
         ctx.textAlign = 'right';
         ctx.textBaseline = 'bottom';
         const markText = '© Mobile Studio';
