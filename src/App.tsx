@@ -313,12 +313,12 @@ export default function App() {
                 </div>
               </div>
 
-              <div className="lg:col-span-6">
-                <div className="aspect-[3/4] max-h-[620px] w-full (oder aspect-[4/5] max-h-[600px] w-full overflow-hidden rounded-2xl
-                  border border-[#EDD6DC] bg-[#F7E8EC] dark:border-zinc-800 dark:bg-zinc-900">
+              <div className="lg:col-span-6 flex justify-center">
+                <div className="aspect-[2/3] w-full max-w-[420px] overflow-hidden rounded-2xl border border-[#EDD6DC] bg-[#F7E8EC] dark:border-zinc-800 dark:bg-zinc-900">
                   <ProtectedCanvas
                     src={HERO_IMAGE_URL}
                     alt="Gestochen scharfes Studio-Portrait im gerichteten Schieferlicht"
+                    objectFit="contain"
                     onProtectedAttempt={triggerProtectionNotice}
                     className="h-full w-full"
                   />
