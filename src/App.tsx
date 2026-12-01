@@ -314,7 +314,8 @@ export default function App() {
               </div>
 
               <div className="lg:col-span-6">
-                <div className="h-[340px] sm:h-[420px] lg:h-full lg:min-h-[460px] overflow-hidden rounded-2xl border border-[#EDD6DC] bg-[#F7E8EC] dark:border-zinc-800 dark:bg-zinc-900">
+                <div className="aspect-[3/4] max-h-[620px] w-full (oder aspect-[4/5] max-h-[600px] w-full overflow-hidden rounded-2xl
+                  border border-[#EDD6DC] bg-[#F7E8EC] dark:border-zinc-800 dark:bg-zinc-900">
                   <ProtectedCanvas
                     src={HERO_IMAGE_URL}
                     alt="Gestochen scharfes Studio-Portrait im gerichteten Schieferlicht"
