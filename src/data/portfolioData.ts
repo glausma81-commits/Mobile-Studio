@@ -41,6 +41,64 @@ export const SHOWCASE_PHOTOS: ShowcasePhoto[] = [
       iso: 'ISO 200',
     },
   },
+  {
+    id: 'Motion-Portrait mit Akzent Miss A.',
+    title: 'Motion-Portrait mit Akzent Miss A.',
+    category: 'Studio', // 'Studio' oder 'Charakter'
+    location: 'Zürich',
+    year: '2026',
+    aspect: 'portrait', // 'portrait' (Hochformat) oder 'landscape' (Querformat) – immer kleingeschrieben!
+    featured: true,
+    imageUrl: '/images/_Y6A6780-Bearbeitet-2.webp',
+    caption:
+      'Kurze Beschreibung des Fotos und der Lichtführung.',
+    exif: {
+      camera: 'Canon',
+      lens: 'RF 28-70mm F2.0',
+      aperture: 'f/2.0',
+      shutter: '1/250s',
+      iso: 'ISO 200',
+    },
+  },
+  {
+    id: 'portrait-4',
+    title: 'Titel für Foto 4',
+    category: 'Charakter',
+    location: 'Zug',
+    year: '2026',
+    aspect: 'landscape',
+    featured: true,
+    imageUrl: '/images/ihr-viertes-foto.webp',
+    caption:
+      'Kurze Beschreibung des Fotos.',
+    exif: {
+      camera: 'Canon',
+      lens: '50mm f/1.2',
+      aperture: 'f/4.0',
+      shutter: '1/320s',
+      iso: 'ISO 160',
+    },
+  },
+  {
+    id: 'portrait-5',
+    title: 'Titel für Foto 5',
+    category: 'Studio',
+    location: 'Zürich',
+    year: '2026',
+    aspect: 'portrait',
+    featured: true,
+    imageUrl: '/images/ihr-fuenftes-foto.webp',
+    caption:
+      'Kurze Beschreibung des Fotos.',
+    exif: {
+      camera: 'Canon',
+      lens: '90mm f/2.5',
+      aperture: 'f/5.6',
+      shutter: '1/200s',
+      iso: 'ISO 100',
+    },
+  },
+  
 ];
 
 export const SERVICES: ServiceItem[] = [
