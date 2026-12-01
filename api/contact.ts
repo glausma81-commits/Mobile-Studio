@@ -60,12 +60,18 @@ export async function POST(request: Request): Promise<Response> {
 Referenz:   ${reference}
 --- KONTAKTDATEN ---
 Name:       ${name}
+
 E-Mail:     ${email || 'Keine Angabe'}
+
 Telefon:    ${phone || 'Keine Angabe'}
+
 --- PROJEKTDETAILS ---
 Bereich:    ${category || 'Allgemeine Anfrage'}
+
 Personen:   ${peopleCount || 'Keine Angabe'}
+
 Empfehlung: ${referral || 'Keine Angabe'}
+
 --- NACHRICHT ---
 ${message}
 ==================================================
