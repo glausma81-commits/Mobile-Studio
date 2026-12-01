@@ -32,7 +32,7 @@ export const SHOWCASE_PHOTOS: ShowcasePhoto[] = [
     featured: true,
     imageUrl: '/images/_Y6A7562-Bearbeitet.webp',
     caption:
-      'Präzises Business- und Charakterportrait im natürlichen Tageslicht — voller Fokus auf Ausdruck, Blickkontakt und feinste Texturen.',
+      'Präzises Charakter und Fashionportrait im Studiolicht — voller Fokus auf Ausdruck, Blickkontakt und feinste Texturen.',
     exif: {
       camera: 'Canon',
       lens: 'RF 28-70mm F2.0',
@@ -51,7 +51,7 @@ export const SHOWCASE_PHOTOS: ShowcasePhoto[] = [
     featured: true,
     imageUrl: '/images/_Y6A6780-Bearbeitet-2.webp',
     caption:
-      'Kurze Beschreibung des Fotos und der Lichtführung.',
+      'Wenn die Haare fliegen, und dazu akzentuierte Haarspitzen.',
     exif: {
       camera: 'Canon',
       lens: 'RF 28-70mm F2.0',
@@ -70,7 +70,7 @@ export const SHOWCASE_PHOTOS: ShowcasePhoto[] = [
     featured: true,
     imageUrl: '/images/_14A4593-Bearbeitet.webp',
     caption:
-      'Kurze Beschreibung des Fotos.',
+      'Farbliche Abhebung vom Hintergrund.',
     exif: {
       camera: 'Canon',
       lens: 'RF 28-70mm f/2.0',
@@ -89,7 +89,7 @@ export const SHOWCASE_PHOTOS: ShowcasePhoto[] = [
     featured: true,
     imageUrl: '/images/_14A3076 Kopie.webp',
     caption:
-      'Kurze Beschreibung des Fotos.',
+      'Freigestellt durch ein Unschärfebokeh.',
     exif: {
       camera: 'Canon',
       lens: 'RF 85mm f/1.2',
@@ -108,7 +108,7 @@ export const SHOWCASE_PHOTOS: ShowcasePhoto[] = [
     featured: true,
     imageUrl: '/images/_Y6A6765-Bearbeitet-2.webp',
     caption:
-      'Kurze Beschreibung des Fotos.',
+      'Farbliche Akzente im Haar.',
     exif: {
       camera: 'Canon',
       lens: 'RF 28-70mm f/2.0',
