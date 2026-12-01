@@ -1,24 +1,24 @@
 import heroSharpPortrait from '../images/_Y6A6833-Bearbeitet-2-Bearbeitet.webp';
-import portraitColorStudio from '../assets/images/portrait_color_studio_1795461595559.jpg';
-import portraitBusinessExecutive from '../assets/images/portrait_business_executive_1795461594709.jpg';
+import portraitFaceD from '../images/_Y6A7263-Bearbeitet-2.webp';
+import portraitFaceA from '../images/_Y6A7562-Bearbeitet.webp';
 import type { ServiceItem, ShowcasePhoto } from '../types/photography';
 
 export const HERO_IMAGE_URL = '/images/_Y6A6833-Bearbeitet-2-Bearbeitet.webp';
 
 export const SHOWCASE_PHOTOS: ShowcasePhoto[] = [
   {
-    id: 'portraet-claire',
+    id: 'Portrait Miss D.',
     title: 'Klarheit im Studiolicht',
     category: 'Studio',
     location: 'Zürich',
     year: '2026',
     aspect: 'landscape',
     featured: true,
-    imageUrl: portraitColorStudio,
+    imageUrl: portraitFaceD,
     caption:
       'Gestochen scharfes Studio-Portrait mit fein modelliertem Beauty-Light und natürlicher Hautzeichnung ohne Retusche-Glättung.',
     exif: {
-      camera: 'Hasselblad X2D 100C',
+      camera: 'Canon',
       lens: '90mm f/2.5',
       aperture: 'f/5.6',
       shutter: '1/200s',
@@ -26,22 +26,22 @@ export const SHOWCASE_PHOTOS: ShowcasePhoto[] = [
     },
   },
   {
-    id: 'portraet-elena-studio',
-    title: 'Präsenz im Tageslicht',
+    id: 'Portrait Miss A. Mobile Studio',
+    title: 'Präsenz im sanften Licht',
     category: 'Charakter',
-    location: 'Zug',
+    location: 'Zürich',
     year: '2026',
-    aspect: 'landscape',
+    aspect: 'Portrait',
     featured: true,
-    imageUrl: portraitBusinessExecutive,
+    imageUrl: portraitFaceA,
     caption:
       'Präzises Business- und Charakterportrait im natürlichen Tageslicht — voller Fokus auf Ausdruck, Blickkontakt und feinste Texturen.',
     exif: {
-      camera: 'Leica SL3',
-      lens: '75mm APO-Summicron',
+      camera: 'Canon',
+      lens: 'RF',
       aperture: 'f/4.0',
       shutter: '1/320s',
-      iso: 'ISO 100',
+      iso: 'ISO 200',
     },
   },
 ];
