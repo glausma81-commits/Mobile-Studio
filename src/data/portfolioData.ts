@@ -1,4 +1,4 @@
-import heroSharpPortrait from '../assets/images/hero_sharp_portrait_1795461594243.jpg';
+import heroSharpPortrait from '../images/_Y6A6833-Bearbeitet-2-Bearbeitet.webp';
 import portraitColorStudio from '../assets/images/portrait_color_studio_1795461595559.jpg';
 import portraitBusinessExecutive from '../assets/images/portrait_business_executive_1795461594709.jpg';
 import type { ServiceItem, ShowcasePhoto } from '../types/photography';
