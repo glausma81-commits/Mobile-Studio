@@ -111,12 +111,12 @@ export function ProtectedCanvas({
         ctx.font = `500 ${fontSize}px "Plus Jakarta Sans", sans-serif`;
         ctx.textAlign = 'right';
         ctx.textBaseline = 'bottom';
-        const markText = '© Mobile Studio by Martin · Ansicht geschützt';
+        const markText = '© Mobile Studio';
         const padX = Math.max(14 * dpr, (targetWidth - Math.min(targetWidth, drawWidth)) / 2 + 16 * dpr);
         const padY = Math.max(12 * dpr, (targetHeight - Math.min(targetHeight, drawHeight)) / 2 + 14 * dpr);
 
         ctx.shadowColor = 'rgba(0, 0, 0, 0.55)';
-        ctx.shadowBlur = 4 * dpr;
+        ctx.shadowBlur = 0 * dpr;
         ctx.fillStyle = 'rgba(255, 255, 255, 0.72)';
         ctx.fillText(markText, targetWidth - padX, targetHeight - padY);
         ctx.restore();
