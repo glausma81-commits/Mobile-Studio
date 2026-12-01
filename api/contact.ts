@@ -55,7 +55,7 @@ export async function POST(request: Request): Promise<Response> {
         pass: process.env.GMAIL_APP_PASSWORD,
       },
     });
-        const mailText = `Neue Kontaktanfrage über Ihre Website
+        const mailText = `Neue Kontaktanfrage über Ihre MOBILE STUDIO Website
 ==================================================
 Referenz:   ${reference}
 --- KONTAKTDATEN ---
