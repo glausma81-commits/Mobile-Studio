@@ -115,7 +115,7 @@ export function ProtectedCanvas({
         const padX = Math.max(14 * dpr, (targetWidth - Math.min(targetWidth, drawWidth)) / 2 + 16 * dpr);
         const padY = Math.max(12 * dpr, (targetHeight - Math.min(targetHeight, drawHeight)) / 2 + 14 * dpr);
 
-        ctx.shadowColor = 'rgba(255, 255, 255, 0.6)';
+        ctx.shadowColor = '#9F3A58';
         ctx.shadowBlur = 500 * dpr;
         ctx.fillStyle = '#D9859B';
         ctx.fillText(markText, targetWidth - padX, targetHeight - padY);
