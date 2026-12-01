@@ -106,7 +106,7 @@ export function ProtectedCanvas({
       ctx.drawImage(img, offsetX, offsetY, drawWidth, drawHeight);
 
       if (showCornerMark) {
-        const fontSize = Math.max(11 * dpr, Math.round(targetWidth * 0.014));
+        const fontSize = Math.max(11 * dpr, Math.round(targetWidth * 0.02));
         ctx.save();
         ctx.font = `600 ${fontSize}px "Plus Jakarta Sans", sans-serif`;
         ctx.textAlign = 'right';
@@ -116,7 +116,7 @@ export function ProtectedCanvas({
         const padY = Math.max(12 * dpr, (targetHeight - Math.min(targetHeight, drawHeight)) / 2 + 14 * dpr);
 
         ctx.shadowColor = '#9F3A58';
-        ctx.shadowBlur = 500 * dpr;
+        ctx.shadowBlur = 8 * dpr;
         ctx.fillStyle = '#D9859B';
         ctx.fillText(markText, targetWidth - padX, targetHeight - padY);
         ctx.restore();
