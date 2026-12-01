@@ -5,7 +5,7 @@ export const HERO_IMAGE_URL = '/images/_Y6A6833-Bearbeitet-2-Bearbeitet.webp';
 export const SHOWCASE_PHOTOS: ShowcasePhoto[] = [
   {
     id: 'Portrait Miss D.',
-    title: 'Klarheit im Studiolicht',
+    title: 'Klarheit im weichen Licht',
     category: 'Studio',
     location: 'Zürich',
     year: '2026',
