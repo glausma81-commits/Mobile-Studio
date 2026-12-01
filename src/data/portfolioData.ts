@@ -3,7 +3,7 @@ import portraitColorStudio from '../assets/images/portrait_color_studio_17954615
 import portraitBusinessExecutive from '../assets/images/portrait_business_executive_1795461594709.jpg';
 import type { ServiceItem, ShowcasePhoto } from '../types/photography';
 
-export const HERO_IMAGE_URL = heroSharpPortrait;
+export const HERO_IMAGE_URL = '/images/_Y6A6833-Bearbeitet-2-Bearbeitet.webp';
 
 export const SHOWCASE_PHOTOS: ShowcasePhoto[] = [
   {
