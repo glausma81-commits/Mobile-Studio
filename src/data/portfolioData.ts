@@ -1,6 +1,6 @@
 import heroSharpPortrait from '../images/_Y6A6833-Bearbeitet-2-Bearbeitet.webp';
-import portraitFaceD from '../images/_Y6A7263-Bearbeitet-2.webp';
-import portraitFaceA from '../images/_Y6A7562-Bearbeitet.webp';
+import portraitFaceD from 'public/images/_Y6A7263-Bearbeitet-2.webp';
+import portraitFaceA from 'public/images/_Y6A7562-Bearbeitet.webp';
 import type { ServiceItem, ShowcasePhoto } from '../types/photography';
 
 export const HERO_IMAGE_URL = '/images/_Y6A6833-Bearbeitet-2-Bearbeitet.webp';
