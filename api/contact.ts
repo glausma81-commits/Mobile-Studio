@@ -79,7 +79,7 @@ Hinweis: Falls eine E-Mail angegeben wurde, können Sie
 einfach auf "Antworten" klicken, um direkt zu schreiben.
 `;
     await transporter.sendMail({
-      from: `"Website Kontaktformular" <${process.env.GMAIL_USER}>`,
+      from: `"${name.replace(/["\r\n]/g, '')} (Anfrage)" <${process.env.GMAIL_USER}>`,
       to: process.env.GMAIL_USER,
        replyTo: email || process.env.GMAIL_USER, // Wenn keine E-Mail da ist, nimmt er Ihre eigene als Fallback
       subject: `Neue Anfrage (Ref: ${reference}) von ${name}`,
