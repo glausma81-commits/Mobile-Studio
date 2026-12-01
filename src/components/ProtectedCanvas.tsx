@@ -106,7 +106,7 @@ export function ProtectedCanvas({
       ctx.drawImage(img, offsetX, offsetY, drawWidth, drawHeight);
 
       if (showCornerMark) {
-        const fontSize = Math.max(11 * dpr, Math.round(targetWidth * 0.02));
+        const fontSize = Math.max(11 * dpr, Math.round(targetWidth * 0.03));
         ctx.save();
         ctx.font = `600 ${fontSize}px "Plus Jakarta Sans", sans-serif`;
         ctx.textAlign = 'right';
