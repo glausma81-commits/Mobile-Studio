@@ -16,10 +16,10 @@ export const SHOWCASE_PHOTOS: ShowcasePhoto[] = [
       'Gestochen scharfes Studio-Portrait mit fein modelliertem Beauty-Light und weicher Hautzeichnung.',
     exif: {
       camera: 'Canon',
-      lens: '90mm f/2.5',
-      aperture: 'f/5.6',
-      shutter: '1/200s',
-      iso: 'ISO 64',
+      lens: 'RF 28-70mm F2.0',
+      aperture: 'f/4.0',
+      shutter: '1/250s',
+      iso: 'ISO 200',
     },
   },
   {
@@ -35,9 +35,9 @@ export const SHOWCASE_PHOTOS: ShowcasePhoto[] = [
       'Präzises Business- und Charakterportrait im natürlichen Tageslicht — voller Fokus auf Ausdruck, Blickkontakt und feinste Texturen.',
     exif: {
       camera: 'Canon',
-      lens: 'RF',
+      lens: 'RF 28-70mm F2.0',
       aperture: 'f/4.0',
-      shutter: '1/320s',
+      shutter: '1/250s',
       iso: 'ISO 200',
     },
   },
