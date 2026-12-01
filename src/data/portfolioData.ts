@@ -1,6 +1,3 @@
-import heroSharpPortrait from '../images/_Y6A6833-Bearbeitet-2-Bearbeitet.webp';
-import portraitFaceD from 'public/images/_Y6A7263-Bearbeitet-2.webp';
-import portraitFaceA from 'public/images/_Y6A7562-Bearbeitet.webp';
 import type { ServiceItem, ShowcasePhoto } from '../types/photography';
 
 export const HERO_IMAGE_URL = '/images/_Y6A6833-Bearbeitet-2-Bearbeitet.webp';
@@ -14,9 +11,9 @@ export const SHOWCASE_PHOTOS: ShowcasePhoto[] = [
     year: '2026',
     aspect: 'landscape',
     featured: true,
-    imageUrl: portraitFaceD,
+    imageUrl: '/images/_Y6A7263-Bearbeitet-2.webp',
     caption:
-      'Gestochen scharfes Studio-Portrait mit fein modelliertem Beauty-Light und natürlicher Hautzeichnung ohne Retusche-Glättung.',
+      'Gestochen scharfes Studio-Portrait mit fein modelliertem Beauty-Light und weicher Hautzeichnung.',
     exif: {
       camera: 'Canon',
       lens: '90mm f/2.5',
@@ -33,7 +30,7 @@ export const SHOWCASE_PHOTOS: ShowcasePhoto[] = [
     year: '2026',
     aspect: 'Portrait',
     featured: true,
-    imageUrl: portraitFaceA,
+    imageUrl: '/images/_Y6A7562-Bearbeitet.webp',
     caption:
       'Präzises Business- und Charakterportrait im natürlichen Tageslicht — voller Fokus auf Ausdruck, Blickkontakt und feinste Texturen.',
     exif: {
