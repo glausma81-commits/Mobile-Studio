@@ -26,7 +26,7 @@ export function Navbar({ onNavigateSection }: NavbarProps) {
         <button
           type="button"
           onClick={() => handleNavClick('top')}
-          className="flex flex-col items-start text-left font-display leading-tight text-black dark:text-[#D9859B] whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#9F3A58] dark:focus-visible:outline-[#D9859B]"
+          className="flex flex-col items-center text-center font-display leading-tight text-black dark:text-[#D9859B] whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#9F3A58] dark:focus-visible:outline-[#D9859B]"
         >
           <span className="text-xl font-semibold tracking-tight">
             Mobile Studio
