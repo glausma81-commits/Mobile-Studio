@@ -955,7 +955,7 @@ export default function App() {
       <footer className="border-t border-[#EDD6DC] bg-[#F9EEF1] py-10 transition-colors duration-200 dark:border-zinc-800 dark:bg-[#111113]">
         <div className="mx-auto flex max-w-[1320px] flex-col gap-5 px-6 text-xs text-black dark:text-[#B96C80] sm:flex-row sm:items-center sm:justify-between lg:px-10">
           <div className="flex flex-wrap items-center gap-2.5">
-            <div className="flex flex-col items-start leading-tight">
+            <div className="flex flex-col items-center text-center leading-tight">
               <span className="text-sm font-medium text-black dark:text-[#D9859B]">
                 © 2026 Mobile Studio
               </span>
