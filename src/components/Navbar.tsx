@@ -22,13 +22,18 @@ export function Navbar({ onNavigateSection }: NavbarProps) {
   return (
     <header className="sticky top-0 z-40 border-b border-[#EDD6DC]/90 bg-[#F9EEF1]/95 backdrop-blur-md transition-colors duration-200 dark:border-zinc-800/80 dark:bg-[#111113]/95">
       <div className="mx-auto flex h-16 max-w-[1320px] items-center justify-between gap-8 px-6 lg:px-10">
-        {/* Zone 1: Single text element wordmark */}
+       {/* Zone 1: Two-line wordmark */}
         <button
           type="button"
           onClick={() => handleNavClick('top')}
-          className="font-display text-xl font-semibold tracking-tight text-black dark:text-[#D9859B] whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#9F3A58] dark:focus-visible:outline-[#D9859B]"
+          className="flex flex-col items-start text-left font-display leading-tight text-black dark:text-[#D9859B] whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#9F3A58] dark:focus-visible:outline-[#D9859B]"
         >
-          Mobile Studio by Martin
+          <span className="text-xl font-semibold tracking-tight">
+            Mobile Studio
+          </span>
+          <span className="text-[11px] font-normal tracking-wide text-black/75 dark:text-[#B96C80]">
+            by Martin
+          </span>
         </button>
 
         {/* Zone 2: 3 concise single-line nav links */}
