@@ -922,19 +922,53 @@ export default function App() {
                       required
                       className="mt-0.5 h-4 w-4 rounded border-zinc-300 text-[#9F3A58] focus:ring-[#9F3A58] dark:border-zinc-700 dark:bg-zinc-800 cursor-pointer"
                     />
-                    <label htmlFor="contactConsent" className="text-xs text-zinc-600 dark:text-zinc-400 cursor-pointer select-none">
-                      Ich willige ein, dass meine Daten zur Kontaktaufnahme und Beantwortung meiner Anfrage verarbeitet werden. Sehen Sie dazu auch meine{' '}
-                       <a 
-    href="/Datenschutzbestimmungen_Mobile_Studio_Fotografie.pdf" 
-    target="_blank" 
-    rel="noopener noreferrer" 
-    className="underline hover:text-[#9F3A58]"
-  >
-    Datenschutzerklärung (Privacy Policy)
-  </a>{' '}
-  verarbeitet werden.
+                                       <label htmlFor="contactConsent" className="text-xs text-zinc-600 dark:text-zinc-400 cursor-pointer select-none">
+                      {lang === 'de' ? (
+                        <>
+                          Ich willige ein, dass meine Angaben zur Kontaktaufnahme und Beantwortung meiner Anfrage gemäss der{' '}
+                          <a
+                            href="/datenschutz.pdf"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="underline font-medium hover:text-[#9F3A58] dark:hover:text-[#D9859B]"
+                          >
+                            Datenschutzerklärung
+                          </a>{' '}
+                          gespeichert und verarbeitet werden, und habe die{' '}
+                          <a
+                            href="/AGB.pdf"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="underline font-medium hover:text-[#9F3A58] dark:hover:text-[#D9859B]"
+                          >
+                            AGB
+                          </a>{' '}
+                          zur Kenntnis genommen.
+                        </>
+                      ) : (
+                        <>
+                          I agree that my details may be stored and processed in accordance with the{' '}
+                          <a
+                            href="/datenschutz.pdf"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="underline font-medium hover:text-[#9F3A58] dark:hover:text-[#D9859B]"
+                          >
+                            Privacy Policy
+                          </a>{' '}
+                          and acknowledge the{' '}
+                          <a
+                            href="/AGB.pdf"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="underline font-medium hover:text-[#9F3A58] dark:hover:text-[#D9859B]"
+                          >
+                            General Terms &amp; Conditions (GTC)
+                          </a>
+                          .
+                        </>
+                      )}
                     </label>
-                  </div>
                   
                   <div className="mt-6 flex items-center justify-end">
                     <button
