@@ -765,7 +765,7 @@ export default function App() {
                   <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
                     <div>
                       <label htmlFor="contact-name" className="block text-xs font-medium text-black dark:text-[#D9859B]">
-                        Ihr Name
+                        Ihr Name/Your Name
                       </label>
                       <input
                         id="contact-name"
