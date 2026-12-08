@@ -812,7 +812,7 @@ export default function App() {
 
                     <div>
                       <label htmlFor="contact-people" className="block text-xs font-medium text-black dark:text-[#D9859B]">
-                        Anzahl Personen
+                        Anzahl Personen/Number of People
                       </label>
                       <input
                         id="contact-people"
