@@ -1023,6 +1023,26 @@ export default function App() {
             >
               {lang === 'de' ? 'Kontakt' : 'Contact'}
             </button>
+
+            {/* ===== GENAU HIER DIE BEIDEN NEUEN LINKS EINFÜGEN ===== */}
+            <a
+              href="/Datenschutzbestimmungen_Mobile_Studio_Fotografie.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-black hover:text-black/70 dark:text-[#C77389] dark:hover:text-[#E59DB0]"
+            >
+              {lang === 'de' ? 'Datenschutz' : 'Privacy'}
+            </a>
+            <a
+              href="/AGB.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-black hover:text-black/70 dark:text-[#C77389] dark:hover:text-[#E59DB0]"
+            >
+              {lang === 'de' ? 'AGB' : 'Terms'}
+            </a>
+            {/* ===================================================== */}
+            
             {/* Sprach-Schalter DE | EN */}
             <button
               type="button"
