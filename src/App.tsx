@@ -830,7 +830,7 @@ export default function App() {
                   <div className="mt-5 grid grid-cols-1 gap-5 sm:grid-cols-2">
                                         <div>
                       <label className="block text-xs font-medium text-black dark:text-[#D9859B]">
-                        Gewünschter Bereich/Area of interest (Mehrfachauswahl möglich/Multiple choice)
+                        Gewünschter Bereich/Area of interest
                       </label>
                       <div className="mt-2 flex flex-wrap gap-2">
                         {[
