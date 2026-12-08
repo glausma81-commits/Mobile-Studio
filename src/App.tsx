@@ -884,7 +884,7 @@ export default function App() {
 
                   <div className="mt-5">
                     <label htmlFor="contact-message" className="block text-xs font-medium text-black dark:text-[#D9859B]">
-                      Projektbeschreibung
+                      Projektbeschreibung/Project description
                     </label>
                     <textarea
                       id="contact-message"
