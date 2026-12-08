@@ -120,7 +120,7 @@ export const SHOWCASE_PHOTOS: ShowcasePhoto[] = [
   
   {
     id: 'Studioportrait mit sanftfarbenem Hintergrund Miss M.',
-    title: 'Gestochen scharfes Studioportrait mit farblichem Hintergrund Miss M.',
+    title: 'Studioportrait mit farblichem Hintergrund Miss M.',
     category: 'Studio',
     location: 'Zürich',
     year: '2026',
@@ -128,7 +128,7 @@ export const SHOWCASE_PHOTOS: ShowcasePhoto[] = [
     featured: true,
     imageUrl: '/images/_14A6692-Bearbeitet.webp',
     caption:
-      'Portrait auf Sanftrosa Hintergrund.',
+      'Gestochen scharfes Portrait auf Sanftrosa Hintergrund.',
     exif: {
       camera: 'Canon',
       lens: 'RF 85mm f/1.2',
@@ -140,7 +140,7 @@ export const SHOWCASE_PHOTOS: ShowcasePhoto[] = [
  
   {
     id: 'Schulterportrait auf sanftfarbenem Hintergrund Miss M.',
-    title: 'Studioportrait über die Schulter mit rosa farbenem Hintergrund Miss M.',
+    title: 'Studioportrait über die Schulter auf sanftfarbenem Hintergrund Miss M.',
     category: 'Studio',
     location: 'Zürich',
     year: '2026',
