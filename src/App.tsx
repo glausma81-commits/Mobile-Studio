@@ -797,7 +797,7 @@ export default function App() {
                   <div className="mt-5 grid grid-cols-1 gap-5 sm:grid-cols-2">
                     <div>
                       <label htmlFor="contact-phone" className="block text-xs font-medium text-black dark:text-[#D9859B]">
-                        Telefonnummer
+                        Telefonnummer/phone number
                       </label>
                       <input
                         id="contact-phone"
