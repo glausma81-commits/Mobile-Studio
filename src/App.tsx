@@ -780,7 +780,7 @@ export default function App() {
 
                     <div>
                       <label htmlFor="contact-email" className="block text-xs font-medium text-black dark:text-[#D9859B]">
-                        E-Mail-Adresse
+                        E-Mail
                       </label>
                       <input
                         id="contact-email"
