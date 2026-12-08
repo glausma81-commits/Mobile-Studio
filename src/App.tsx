@@ -927,7 +927,7 @@ export default function App() {
                         <>
                           Ich willige ein, dass meine Angaben zur Kontaktaufnahme und Beantwortung meiner Anfrage gemäss der{' '}
                           <a
-                            href="/datenschutz.pdf"
+                            href="/Datenschutzbestimmungen_Mobile_Studio_Fotografie.pdf"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="underline font-medium hover:text-[#9F3A58] dark:hover:text-[#D9859B]"
@@ -949,7 +949,7 @@ export default function App() {
                         <>
                           I agree that my details may be stored and processed in accordance with the{' '}
                           <a
-                            href="/datenschutz.pdf"
+                            href="/Datenschutzbestimmungen_Mobile_Studio_Fotografie.pdf"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="underline font-medium hover:text-[#9F3A58] dark:hover:text-[#D9859B]"
