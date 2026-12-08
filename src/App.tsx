@@ -969,6 +969,7 @@ export default function App() {
                         </>
                       )}
                     </label>
+  </div>
                   
                   <div className="mt-6 flex items-center justify-end">
                     <button
