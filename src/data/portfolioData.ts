@@ -126,7 +126,7 @@ export const SHOWCASE_PHOTOS: ShowcasePhoto[] = [
     year: '2026',
     aspect: 'portrait',
     featured: true,
-    imageUrl: '/images/_Y6A6692-Bearbeitet.webp',
+    imageUrl: '/images/_14A6692-Bearbeitet.webp',
     caption:
       'Portrait auf Rosa Hintergrund.',
     exif: {
@@ -146,7 +146,7 @@ export const SHOWCASE_PHOTOS: ShowcasePhoto[] = [
     year: '2026',
     aspect: 'portrait',
     featured: true,
-    imageUrl: '/images/_Y6A6694-Bearbeitet.webp',
+    imageUrl: '/images/_14A6694-Bearbeitet.webp',
     caption:
       'Portrait über die Schulter auf Rosa Hintergrund.',
     exif: {
